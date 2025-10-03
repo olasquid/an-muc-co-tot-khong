@@ -27,4 +27,4 @@ Iodine: Giúp tuyến giáp hoạt động bình thường, cân bằng hormone 
 Kẽm: Tăng cường miễn dịch, hỗ trợ chức năng sinh sản và làm lành vết thương.
 Sắt: Phòng ngừa thiếu máu, nâng cao sức khỏe tim mạch và cải thiện năng lượng tổng thể.
 Với bảng thành phần dinh dưỡng ấn tượng, không khó để hiểu vì sao mực lại được đánh giá cao trong các chế độ ăn lành mạnh. Và đây cũng là tiền đề để trả lời cho câu hỏi “ăn mực có tác dụng gì với sức khỏe?” mà chúng ta sẽ tìm hiểu chi tiết trong phần tiếp theo.
-Chi tiết xem tại: [https://olasquid.com/an-muc-co-tot-khong/](url)
+Chi tiết xem tại: https://olasquid.com/an-muc-co-tot-khong/ 
